@@ -1,3 +1,4 @@
+<img width="1317" height="702" alt="Captura de pantalla 2026-07-22 231753" src="https://github.com/user-attachments/assets/499c8bc2-7b86-4f73-b348-05e53da8f151" />
 # Dashboard de Consumo Energético y Eficiencia — Planta de Procesamiento Pesquero
 
 Dashboard en Power BI que analiza el consumo energético (KWh) y la eficiencia (KWh por tonelada procesada) de dos plantas de procesamiento, cada una con dos líneas de producción y turnos día/noche, entre enero y junio de 2025.
